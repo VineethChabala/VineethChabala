@@ -658,6 +658,29 @@ img {
   border: 1px solid rgba(139, 92, 246, 0.2);
 }
 
+
+.project-links {
+  display: flex;
+  gap: var(--gap-sm);
+  margin-top: var(--gap-md, 16px);
+}
+
+.project-link {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: #60a5fa;
+  text-decoration: none;
+  padding: 4px 12px;
+  border-radius: 50px;
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.project-link:hover {
+  background: rgba(96, 165, 250, 0.12);
+  color: #93c5fd;
+}
+
 /* ===== SKILLS SECTION ===== */
 #skills {
   padding: var(--section-padding);
